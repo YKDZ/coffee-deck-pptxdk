@@ -1,0 +1,20 @@
+{
+  "name": "pptxdk-trial",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.11.0"
+  },
+  "scripts": {
+    "build": "pptxdk build deck.tsx -o coffee.pptx",
+    "preview": "pptxdk preview deck.tsx -o out/preview",
+    "render": "bash scripts/render.sh"
+  },
+  "dependencies": {
+    "@officedk/pptxdk": "0.4.0",
+    "react": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0"
+  }
+}
